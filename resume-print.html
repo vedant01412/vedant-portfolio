@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Vedant Chhawchharia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* Styling for print-friendly A4 view */
+    :root {
+      --primary: #0f172a;
+      --secondary: #475569;
+      --border: #cbd5e1;
+      --text: #1e293b;
+      --light-bg: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      font-size: 11.5pt;
+      background: #ffffff;
+      padding: 0.4in;
+    }
+
+    /* CV container representing A4 size proportions */
+    .cv-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Header styling */
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .header h1 {
+      font-size: 26pt;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 4px;
+    }
+
+    .header p {
+      font-size: 11pt;
+      font-weight: 400;
+      color: var(--secondary);
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 9.5pt;
+      color: var(--secondary);
+    }
+
+    .contact-info span {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .contact-info span:not(:last-child)::after {
+      content: ' | ';
+      margin-left: 15px;
+      color: var(--border);
+    }
+
+    /* Section headings styling */
+    .section-title {
+      font-size: 12.5pt;
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1.5px solid var(--primary);
+      padding-bottom: 4px;
+      margin-top: 18px;
+      margin-bottom: 10px;
+    }
+
+    /* Section content grids */
+    .grid-entry {
+      margin-bottom: 12px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      font-size: 11.5pt;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .entry-subtitle {
+      font-size: 10.5pt;
+      font-weight: 500;
+      color: var(--secondary);
+    }
+
+    .entry-date {
+      font-size: 10pt;
+      color: var(--secondary);
+      font-weight: 500;
+    }
+
+    /* Bullet lists */
+    ul {
+      margin-left: 18px;
+      margin-top: 4px;
+      font-size: 10pt;
+      color: var(--secondary);
+    }
+
+    li {
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+
+    /* Education Table layout for precise alignment */
+    .edu-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+    }
+
+    .edu-table th, .edu-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      font-size: 10.5pt;
+    }
+
+    .edu-table th {
+      background: var(--light-bg);
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .edu-table td {
+      color: var(--secondary);
+    }
+
+    /* Skills group format */
+    .skills-group {
+      font-size: 10pt;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .skills-group strong {
+      color: var(--primary);
+    }
+
+    .skills-group span {
+      color: var(--secondary);
+    }
+
+    /* Printable helper class */
+    .no-print-btn {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 10pt;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      font-family: inherit;
+    }
+
+    .no-print-btn:hover {
+      background: #334155;
+    }
+
+    /* Media Print configurations */
+    @media print {
+      body {
+        padding: 0;
+        font-size: 11pt;
+      }
+      .no-print-btn {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Print Trigger Button (Hidden when printing) -->
+  <button class="no-print-btn" onclick="window.print()">
+    Save as PDF / Print
+  </button>
+
+  <div class="cv-container">
+    
+    <!-- Header -->
+    <div class="header">
+      <h1>Vedant Chhawchharia</h1>
+      <p>Marketing Professional &amp; Brand Strategist</p>
+      <div class="contact-info">
+        <span>Age: 22, Male</span>
+        <span>Mobile: +91 762298 2700</span>
+        <span>Email: vedant01412@gmail.com</span>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="section-title">Education</div>
+    <table class="edu-table">
+      <thead>
+        <tr>
+          <th>Degree / Certificate</th>
+          <th>Year</th>
+          <th>Institution</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>BBA Honours (Marketing)</strong></td>
+          <td>2021-24</td>
+          <td>Christ University, Bengaluru</td>
+        </tr>
+        <tr>
+          <td><strong>ISC (Class XII)</strong></td>
+          <td>2021</td>
+          <td>JG International School, Ahmedabad</td>
+        </tr>
+        <tr>
+          <td><strong>ICSE (Class X)</strong></td>
+          <td>2019</td>
+          <td>JG International School, Ahmedabad</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Internships -->
+    <div class="section-title">Work Experience</div>
+    
+    <div class="grid-entry">
+      <div class="entry-header">
+        <span class="entry-title">Business Development Executive</span>
+        <span class="entry-date">July 2024 — January 2025</span>
+      </div>
+      <div class="entry-subtitle">Jayshree Industries, Bengaluru — Merchant Exports</div>
+      <ul>
+        <li>Coordinated the entire trade supply chain cycle from purchase confirmation to logistics and final delivery.</li>
+        <li>Spearheaded a product launch in an international market, managing packaging development and brand positioning.</li>
+        <li>Aligned packaging design and brand identity with international consumer preferences.</li>
+      </ul>
+    </div>
+
+    <div class="grid-entry">
+      <div class="entry-header">
+        <span class="entry-title">Marketing Intern</span>
+        <span class="entry-date">May 2023 — July 2023</span>
+      </div>
+      <div class="entry-subtitle">Akuntha Projects Private Limited, Gandhinagar</div>
+      <ul>
+        <li>Managed corporate social media channels, market research database, and lead generation tasks.</li>
+        <li>Optimized search engine optimized (SEO) website content, improving company visibility on organic search engines.</li>
+        <li>Formulated layout graphics, illustrations, and copywriting for flyers and marketing brochures.</li>
+        <li>Sorted and segregated primary databases for target market research.</li>
+      </ul>
+    </div>
+
+    <!-- Academic Projects -->
+    <div class="section-title">Academic Projects</div>
+    
+    <div class="grid-entry">
+      <div class="entry-header">
+        <span class="entry-title">Dissertation: Impact of Sports Sponsorship</span>
+        <span class="entry-date">2023 — 2024</span>
+      </div>
+      <p style="font-size: 10pt; color: var(--secondary); margin-left: 2px;">
+        A descriptive research project analyzing "Impact of sports sponsorship on consumer purchase intention and its mediating effect through sponsor associated emotions" by collecting and interpreting primary consumer survey data.
+      </p>
+    </div>
+
+    <div class="grid-entry">
+      <div class="entry-header">
+        <span class="entry-title">Social Responsibility Project</span>
+        <span class="entry-date">2022</span>
+      </div>
+      <div class="entry-subtitle">Collaboration with Ebenezer Mission Charitable Trust</div>
+      <ul>
+        <li>Led a diverse team of over 10 students organizing sports and activity workshops for underprivileged youth.</li>
+        <li>Initiated an online crowdfunding campaign, raising approximately Rs. 15,000 for infrastructure and local educational support.</li>
+      </ul>
+    </div>
+
+    <!-- Positions of Responsibility -->
+    <div class="section-title">Positions of Responsibility</div>
+    
+    <div class="grid-entry">
+      <div class="entry-header">
+        <span class="entry-title">Royal Fork Chess Club (Christ University)</span>
+        <span class="entry-date">2021 — 2024</span>
+      </div>
+      <div class="entry-subtitle">Co-Founder &amp; Managerial Head</div>
+      <ul>
+        <li>Co-founded and structured the university chess club, managing member enrollment and active schedules.</li>
+        <li>Directed club events, scheduled tournaments, and gathered logistics/supply requirements.</li>
+        <li>Managed club budgets, promotional campaigns, and sponsorships to increase campus engagement.</li>
+      </ul>
+    </div>
+
+    <!-- Extra-Curricular Activities -->
+    <div class="section-title">Extra-Curricular Activities &amp; Achievements</div>
+    <ul>
+      <li>Participated in the North-West Regional (NWR) Tournament in Badminton.</li>
+      <li>Represented Christ University (Bannerghatta Road Campus) Chess sports team at inter-university championships held in St. Joseph University.</li>
+      <li>Recreational interests: plays badminton, chess, cricket, and football.</li>
+    </ul>
+
+    <!-- Core Skills & Courses -->
+    <div class="section-title">Skills &amp; Certifications</div>
+    <div class="skills-group">
+      <strong>Core Competencies:</strong> 
+      <span>Brand Strategy, Digital Marketing, SEO Content, Market Research, Business Analytics, Project Management, Event Planning, Logistics Coordination.</span>
+    </div>
+    <div class="skills-group">
+      <strong>Academic Certifications:</strong> 
+      <span>Business Analytics (Internshala) | Foundation in Digital Marketing (Google) | Project Management (Coursera/Google) | E-commerce Management (Swayam).</span>
+    </div>
+
+  </div>
+
+  <!-- Auto-print script -->
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        window.print();
+      }, 500);
+    });
+  </script>
+</body>
+</html>

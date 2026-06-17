@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vedant Chhawchharia - Portfolio website. Marketing Professional, Brand Strategist, Co-Founder of Royal Fork Chess Club.">
+  <title>Vedant Chhawchharia | Marketing & Brand Strategist Portfolio</title>
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for modern visuals -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated Backdrop -->
+  <div class="aurora" aria-hidden="true">
+    <span class="a1"></span>
+    <span class="a2"></span>
+    <span class="a3"></span>
+    <span class="a4"></span>
+  </div>
+  
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Hero Section -->
+  <header class="hero-cover" id="home">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="ping"></span>
+        <span class="badge-text">Available for Opportunities</span>
+      </div>
+      
+      <div class="profile-container reveal">
+        <img class="profile-photo" src="vedant.png" alt="Vedant Chhawchharia">
+        <div class="profile-glow"></div>
+      </div>
+
+      <h1 class="reveal">
+        <span class="line1">Vedant</span>
+        <span class="line2">Chhawchharia</span>
+      </h1>
+      
+      <p class="hero-subtitle reveal">Brand Strategist &amp; Marketing Professional</p>
+      
+      <!-- Quick Info Bar -->
+      <div class="quick-info-bar reveal">
+        <div class="info-item">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>BBA Marketing (Hons)</span>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-cake-candles"></i>
+          <span>Age 22</span>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Bengaluru / Gandhinagar</span>
+        </div>
+      </div>
+
+      <div class="hero-cta reveal">
+        <a href="#about" class="btn btn-primary">
+          Explore Journey <i class="fa-solid fa-arrow-down"></i>
+        </a>
+        <a href="resume-print.html" target="_blank" class="btn btn-ghost">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+
+      <!-- Quick Socials -->
+      <div class="hero-socials reveal">
+        <a href="mailto:vedant01412@gmail.com" title="Email Me"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+917622982700" title="Call Me"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Scroll Mouse Hint -->
+    <div class="scroll-hint">
+      <span class="mouse"></span>
+      <span class="hint-text">Scroll Down</span>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky-nav">
+    <div class="nav-container">
+      <a href="#home" class="logo-link">Vedant<span>.</span></a>
+      <ul>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#timeline" class="nav-item">Timeline</a></li>
+        <li><a href="#chess" class="nav-item">Chess Club</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#interests" class="nav-item">Interests</a></li>
+        <li><a href="#decode" class="nav-item">Marketing Insights</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <!-- About Me Section -->
+    <section id="about" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">01 // Who I Am</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="reveal about-content">
+        <p class="s-intro">
+          I am a results-oriented Marketing Professional with a BBA Honours in Marketing from Christ University. I blend analytical thinking, strategic market research, and creative execution to craft narratives that align brands with consumer behavior and preferences.
+        </p>
+        <p class="about-desc">
+          My experience spans executing product launches in international markets, optimizing SEO and web content to drive organic traffic, and analyzing the emotional impact of sports sponsorships. I thrive in challenging roles where I can decode consumer choices, optimize brand positioning, and coordinate cross-functional logistics to deliver success.
+        </p>
+        
+        <!-- Quick Stats Strip -->
+        <div class="stats grid-3">
+          <div class="stat">
+            <span class="num">2+</span>
+            <span class="lbl">Internships / Roles</span>
+          </div>
+          <div class="stat">
+            <span class="num">15k+</span>
+            <span class="lbl">Crowdfund Raised (INR)</span>
+          </div>
+          <div class="stat">
+            <span class="num">1</span>
+            <span class="lbl">Chess Club Founded</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div">
+
+    <!-- Timeline / Experience / Education Section -->
+    <section id="timeline" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">02 // Experience &amp; Academic Milestones</span>
+        <h2>My Journey</h2>
+      </div>
+
+      <!-- Tab Controls for Timeline -->
+      <div class="timeline-tabs reveal">
+        <button class="tab-btn active" data-tab="experience">
+          <i class="fa-solid fa-briefcase"></i> Work History
+        </button>
+        <button class="tab-btn" data-tab="projects">
+          <i class="fa-solid fa-list-check"></i> Projects
+        </button>
+        <button class="tab-btn" data-tab="education">
+          <i class="fa-solid fa-graduation-cap"></i> Education
+        </button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div class="tab-content-container reveal">
+        
+        <!-- Experience Tab -->
+        <div class="tab-panel active" id="experience">
+          <div class="journey-timeline">
+            
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">July 2024 — January 2025</span>
+                <h3>Business Development Executive</h3>
+                <span class="tl-company">Jayshree Industries, Bengaluru (Merchant Exports)</span>
+                <p class="tl-desc">
+                  Coordinated the entire trade cycle from purchase confirmation through logistics to final international delivery. 
+                </p>
+                <ul class="tl-bullets">
+                  <li>Spearheaded a product launch in international markets, managing brand positioning and packaging development.</li>
+                  <li>Aligned product features and visual identity with global consumer preferences.</li>
+                  <li>Ensured seamless supply chain coordination across vendors, shippers, and customers.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-bullhorn"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">May 2023 — July 2023</span>
+                <h3>Marketing Intern</h3>
+                <span class="tl-company">Akuntha Projects Private Limited, Gandhinagar</span>
+                <p class="tl-desc">
+                  Supported marketing campaigns and lead generation initiatives for a Solar &amp; Electrical EPC, Operations and Maintenance company.
+                </p>
+                <ul class="tl-bullets">
+                  <li>Managed company social media handles and content strategy to boost digital presence.</li>
+                  <li>Authored search engine optimized (SEO) website content, raising organic search visibility and search engine results ranking.</li>
+                  <li>Assisted in formatting graphics and copywriting for promotional flyers and brochures.</li>
+                  <li>Handled market research, database sorting, and lead segregation.</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Projects Tab -->
+        <div class="tab-panel" id="projects">
+          <div class="journey-timeline">
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">2023 — 2024</span>
+                <h3>Academic Dissertation: Sports Sponsorship</h3>
+                <span class="tl-company">Undergraduate Research Project</span>
+                <p class="tl-desc">
+                  Conducted a descriptive research project: <em>"Impact of sports sponsorship on consumer purchase intention and its mediating effect through sponsor associated emotions."</em>
+                </p>
+                <ul class="tl-bullets">
+                  <li>Collected and analyzed primary quantitative data to map the emotional pathway between sponsorship and buying choices.</li>
+                  <li>Synthesized critical insights on consumer behavior and emotional branding.</li>
+                  <li>Explored strategic value in sports sponsorships for global brands.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">2022</span>
+                <h3>Social Responsibility Project</h3>
+                <span class="tl-company">In collaboration with Ebenezer Mission Charitable Trust</span>
+                <p class="tl-desc">
+                  Led community-focused developmental workshops and fundraising drives.
+                </p>
+                <ul class="tl-bullets">
+                  <li>Supervised a cross-functional team of 10+ student members.</li>
+                  <li>Organized sports and activity workshops to encourage extracurricular participation for underprivileged children.</li>
+                  <li>Launched an online crowdfunding campaign, raising approximately <strong>Rs. 15,000</strong> to improve local education facilities and classroom infrastructure.</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Education Tab -->
+        <div class="tab-panel" id="education">
+          <div class="journey-timeline">
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">2021 — 2024</span>
+                <h3>BBA Honours (Marketing)</h3>
+                <span class="tl-company">Christ University, Bengaluru</span>
+                <p class="tl-desc">
+                  Focused study on Consumer Behavior, Brand Management, Digital Marketing, and Market Research. Actively participated in sports and university club leadership.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-school"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">2021</span>
+                <h3>ISC (Class XII)</h3>
+                <span class="tl-company">JG International School, Ahmedabad</span>
+                <p class="tl-desc">
+                  Completed commerce focus courses.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="tl-icon"><i class="fa-solid fa-school"></i></div>
+              <div class="tl-content">
+                <span class="tl-date">2019</span>
+                <h3>ICSE (Class X)</h3>
+                <span class="tl-company">JG International School, Ahmedabad</span>
+                <p class="tl-desc">
+                  Completed secondary school courses.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="div">
+
+    <!-- Chess Club Section -->
+    <section id="chess" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">03 // Leadership &amp; Clubs</span>
+        <h2>Royal Fork Chess Club</h2>
+      </div>
+
+      <div class="chess-highlight reveal">
+        <div class="chess-text">
+          <span class="club-tag"><i class="fa-solid fa-chess-knight"></i> Co-Founder &amp; Managerial Head</span>
+          <p class="s-intro">
+            Co-founded and established the **Royal Fork Chess Club** at Christ University, setting up its structure, event pipeline, and promotional framework from scratch.
+          </p>
+          <ul class="chess-bullets">
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Event Strategy:</strong> Organized, scheduled, and budgeted major tournaments, logistics, and club meets.</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Team Operations:</strong> Directed operations and events departments, coordinating volunteer roles.</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Marketing &amp; Finance:</strong> Drafted sponsorships, formulated financial strategies, and drove promotional campaigns to maximize student engagement.</li>
+          </ul>
+        </div>
+        <div class="chess-image-wrapper">
+          <div class="chess-image-frame">
+            <img src="vedant.png" alt="Vedant - Co-Founder of Royal Fork Chess Club">
+            <div class="image-label">Co-Founders Circle</div>
+          </div>
+          <div class="image-deco"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div">
+
+    <!-- Skills & Certifications Section -->
+    <section id="skills" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">04 // Core Competencies</span>
+        <h2>Skills &amp; Qualifications</h2>
+      </div>
+
+      <div class="skills-grid reveal">
+        
+        <!-- Skill Cards -->
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-square-poll-vertical"></i> Brand &amp; Digital Marketing</h3>
+          <div class="tags-group">
+            <span class="skill-tag">SEO Content</span>
+            <span class="skill-tag">Social Media Management</span>
+            <span class="skill-tag">Brand Positioning</span>
+            <span class="skill-tag">Product Launch Strategy</span>
+            <span class="skill-tag">Copywriting</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-magnifying-glass-chart"></i> Market Analytics</h3>
+          <div class="tags-group">
+            <span class="skill-tag">Market Research</span>
+            <span class="skill-tag">Business Analytics</span>
+            <span class="skill-tag">Consumer Behavior Studies</span>
+            <span class="skill-tag">Data Segregation</span>
+            <span class="skill-tag">Competitor Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-people-roof"></i> Operations &amp; Leadership</h3>
+          <div class="tags-group">
+            <span class="skill-tag">Project Management</span>
+            <span class="skill-tag">Event Coordination</span>
+            <span class="skill-tag">Supply Chain Coordination</span>
+            <span class="skill-tag">Budgeting &amp; Finance</span>
+            <span class="skill-tag">Team Leadership</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Professional Certifications -->
+      <div class="certifications-section reveal">
+        <h3>Academic Certifications</h3>
+        <div class="certs-list grid-2">
+          
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+            <div class="cert-details">
+              <h4>Foundation in Digital Marketing</h4>
+              <span>Google Academy</span>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="cert-details">
+              <h4>Business Analytics</h4>
+              <span>Internshala Certified</span>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="cert-details">
+              <h4>Project Management</h4>
+              <span>Google (via Coursera)</span>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <div class="cert-details">
+              <h4>E-Commerce Management</h4>
+              <span>Swayam Program</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="div">
+
+    <!-- Hobbies & Interests Section -->
+    <section id="interests" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">05 // Life Outside Work</span>
+        <h2>Hobbies &amp; Interests</h2>
+      </div>
+
+      <p class="s-intro reveal">
+        My drive is fueled by a competitive spirit and interest in strategy, which shows in my hobbies and activities.
+      </p>
+
+      <div class="interests-grid reveal">
+        
+        <!-- Sports Grid -->
+        <div class="interest-card sports-card">
+          <div class="card-glow"></div>
+          <i class="fa-solid fa-ranking-star card-icon-top"></i>
+          <h3>Active Sports</h3>
+          <p>Passionate about playing and competing on court, field, and board.</p>
+          <ul class="interest-bullets">
+            <li><i class="fa-solid fa-chess"></i> <strong>Chess:</strong> University team member. Represented Christ University Bannerghatta Road campus in inter-college championships.</li>
+            <li><i class="fa-solid fa-table-tennis-paddle-ball"></i> <strong>Badminton:</strong> Regional level player. Competed in the North-West Regional (NWR) Tournament.</li>
+            <li><i class="fa-solid fa-baseball-bat-ball"></i> <strong>Cricket &amp; Football:</strong> Active recreational player.</li>
+          </ul>
+        </div>
+
+        <div class="interest-card fans-card">
+          <div class="card-glow"></div>
+          <i class="fa-solid fa-fire card-icon-top"></i>
+          <h3>Sports Fanhood</h3>
+          <p>A loyal follower of competitive sports franchises and icons.</p>
+          <div class="fan-subgrids">
+            <div class="fan-tag"><i class="fa-solid fa-futbol text-barca"></i> FC Barcelona &amp; Messi Fan</div>
+            <div class="fan-tag"><i class="fa-solid fa-car-side text-ferrari"></i> Scuderia Ferrari &amp; F1</div>
+            <div class="fan-tag"><i class="fa-solid fa-helmet-safety text-hamilton"></i> Lewis Hamilton Fan</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="div">
+
+    <!-- Interactive Marketing Decode Widget -->
+    <section id="decode" class="section-block">
+      <div class="ch reveal">
+        <span class="ch-num">06 // Decoding the Why</span>
+        <h2>Marketing Case Decodes</h2>
+      </div>
+      
+      <p class="s-intro reveal">
+        I love analyzing marketing campaigns and consumer trends to decode the underlying strategy. Select a brand below to read my strategic analysis:
+      </p>
+
+      <div class="decode-widget reveal" id="decodeWidget">
+        <div class="brand-selectors">
+          <button class="brand-tab active" data-brand="barcelona">
+            <i class="fa-solid fa-futbol"></i> Barca &amp; Emotional Value
+          </button>
+          <button class="brand-tab" data-brand="ferrari">
+            <i class="fa-solid fa-car"></i> Ferrari Brand Equity
+          </button>
+          <button class="brand-tab" data-brand="social">
+            <i class="fa-solid fa-bullhorn"></i> Social Sponsorships
+          </button>
+        </div>
+
+        <div class="decode-content">
+          <div class="decode-panel active" id="decode-barcelona">
+            <h3>Football Fanhood &amp; The "Més que un club" Sentiment</h3>
+            <span class="decode-meta"><i class="fa-solid fa-key"></i> Key Decode: Emotional Value &amp; Global Fan Engagement</span>
+            <p>
+              FC Barcelona's brand operates on high emotional equity. Its motto "Més que un club" (More than a club) builds community value, which converts regional identity into global sponsorship value. 
+            </p>
+            <p>
+              When a franchise aligns with icons like Lionel Messi, the brand equity of the player and club merge. This boosts jersey sales, worldwide broadcast ratings, and premium sponsorships (e.g., Spotify). This case shows how emotional loyalty shapes modern consumer purchasing.
+            </p>
+          </div>
+
+          <div class="decode-panel" id="decode-ferrari">
+            <h3>Scuderia Ferrari: Pricing Veblen Goods via Racing</h3>
+            <span class="decode-meta"><i class="fa-solid fa-key"></i> Key Decode: The Veblen Effect &amp; Heritage Marketing</span>
+            <p>
+              Ferrari rarely uses traditional advertising. Instead, it positions Formula 1 racing as its primary marketing channel. The racing team builds brand credibility, enabling Ferrari to sell street cars as Veblen goods (where higher prices increase demand).
+            </p>
+            <p>
+              Every race serves as a real-time product demonstration. The prestige of F1, associated with drivers like Lewis Hamilton, keeps Scuderia Ferrari at the top of the luxury consumer mindset.
+            </p>
+          </div>
+
+          <div class="decode-panel" id="decode-social">
+            <h3>The ROI of Sports &amp; Social Responsibility</h3>
+            <span class="decode-meta"><i class="fa-solid fa-key"></i> Key Decode: Brand Trust &amp; Corporate Responsibility</span>
+            <p>
+              In my dissertation and CSR project, I studied how sports and charitable initiatives build brand trust. Consumers choose brands that align with their personal values.
+            </p>
+            <p>
+              When brands sponsor local community sports or fundraise for education, they build emotional connections. This approach generates goodwill and enhances customer lifetime value (LTV).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <span class="logo-link">Vedant<span>.</span></span>
+      <p>BBA Marketing Graduate &amp; Brand Strategist</p>
+      <p class="credits">Made with <i class="fa-solid fa-heart heart"></i> &amp; Antigravity Agentic Design</p>
+      <p class="copyright">&copy; 2026 Vedant Chhawchharia. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
